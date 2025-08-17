@@ -1,0 +1,127 @@
+body{
+    background-color: #f5eaf0;
+}
+.navbar img{
+  padding-left:50px;  
+
+}
+.navbar a{
+    padding-left:50px;
+    font-size: 30px;
+    text-align: center;
+    color:black;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color:pink;
+}
+.navbar button{
+    color:white;
+    width:100px;
+    height:30px;
+    background-color:#F63CB2;
+    border-radius: 10px;
+}
+.navbar button:hover{
+    color:black;
+}
+/* catogories */
+.catogories h1{
+    text-align: left;
+    margin:50px;
+    font-size: 2rem;
+}
+.images img{
+    height:150px;
+    width:150px;
+    border-radius:50%;
+margin-left:30px;
+}
+.images h2{
+    margin-left:70px;
+}
+.imges{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+    margin-left:70px;
+}
+.feature{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:50px;
+}
+.card{
+    border:1px solid grey;
+    box-shadow:1px 2px 3px grey;
+    width:350px;
+    line-height:10px;
+text-align: center;
+font-size: 15px;
+margin-left:30px;
+background-color: white;
+}
+.card img{
+    margin:20px;
+}
+.rate{
+    display:flex;
+    flex-direction:row;
+    gap:200px;
+}
+.card button{
+    width:250px;
+    height:40px;
+    background-color: #F63CB2;
+border-radius:20px;
+border:none;
+color:white;
+font-size: 20px;
+margin-bottom:30px;
+}
+.card button:hover{
+    color:black;
+    background-color: #eeaed3;
+}
+.more{
+    margin-left:500px;
+    width:250px;
+    height:50px;
+    margin-top:50px;
+    border:3px solid #F63CB2;
+    background-color:white;
+    color:black;
+    border-radius:10px;
+    font-size: 20px;
+}
+/* last page */
+.lastpage{
+    width:100%;
+    height:100%;
+    background-color: #F63CB2;
+    padding-top:50px;
+    margin-top:100px;
+}
+.lastlist{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    margin-left:50px;
+    padding-top:100px;
+}
+.list{
+    font-size:20px;
+    color:white;
+}
+.list a{
+    text-decoration: none;
+    color:white;
+}
+.list img{
+    margin-top:30px;
+}
+footer{
+    text-align: center;
+    color:white;
+    font-size: rem;
+}
